@@ -1,0 +1,17 @@
+# Security (2026-12-16): weekly grouped dependency updates.
+# cooldown waits 3 days after a release before proposing it (guards against
+# freshly published malicious versions); security fixes are not delayed.
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directories:
+      - "/"
+      - "/website"
+    schedule:
+      interval: "weekly"
+    cooldown:
+      default-days: 3
+    groups:
+      all-updates:
+        patterns: ["*"]
+    open-pull-requests-limit: 5
