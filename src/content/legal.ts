@@ -23,6 +23,9 @@ export const legalConfig = {
   releaseLabel: 'First public release candidate',
   developerName: 'Pineapple App',
   copyrightName: 'Pineapple App',
+  // Website Play Store button: '#' keeps it shown as "coming soon" (disabled).
+  // Replace with the real Play Store URL at launch.
+  futurePlayStoreUrl: '#',
   smallPrint:
     'Pineapple is an independent travel companion app and is not affiliated with any government authority.',
 } as const;
